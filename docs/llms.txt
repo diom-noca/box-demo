@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Box files, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/mviVc82
 Product: https://noca.ai/integrations/box/
 Source: https://github.com/diom-noca/box-demo
 Organization: https://noca.ai/llms.txt

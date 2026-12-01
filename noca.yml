@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/box-demo/
 one_liner: A prompt builds a public page with three Box files, and a download when a status changes.
 product: Box Integration
 product_url: https://noca.ai/integrations/box/
-demo_url:
+demo_url: https://app.noca.ai/s/mviVc82
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=box-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=box-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the file page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Box demo at https://app.noca.ai/s/mviVc82. It shows fictional files and does not connect to a live Box account.
   - q: Does this demo connect to a live Box account?
     a: No. It uses three fictional files so the demo does not need a paid Box account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
